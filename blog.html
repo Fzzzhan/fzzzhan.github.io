@@ -1,0 +1,147 @@
+<!--
+  @Author: Fengze Han
+  @Date:   2026-12-24
+-->
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Blog Archive | Fengze Han</title>
+  <meta name="description" content="Fengze Han 的博客文章列表。">
+  <meta name="author" content="Fengze Han">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="icon" href="./images/robotics.ico" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&amp;family=IBM+Plex+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+  <nav class="navigation">
+    <div class="nav-container">
+      <div class="nav-links">
+        <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+        <a href="index.html#about" class="nav-link">About</a>
+        <a href="index.html#blog" class="nav-link">Blog</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </div>
+
+      <div class="nav-action-buttons">
+        <div class="wechat-btn-container">
+          <button class="action-btn wechat-btn" aria-label="WeChat QR Code">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.428c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-5.523 3.397-6.95 1.158-.509 2.406-.768 3.654-.768.235 0 .47.016.705.034C16.112 4.214 12.81 2.188 8.691 2.188zm-2.493 5.39c.48 0 .87.39.87.87s-.39.87-.87.87-.87-.39-.87-.87.39-.87.87-.87zm4.986 0c.48 0 .87.39.87.87s-.39.87-.87.87-.87-.39-.87-.87.39-.87.87-.87zm6.816 1.043c-3.857 0-7 2.467-7 5.507 0 1.736.957 3.296 2.463 4.363a.48.48 0 0 1 .174.543l-.32 1.176a.425.425 0 0 0-.039.175c0 .134.107.241.237.241a.265.265 0 0 0 .137-.044l1.563-.915a.707.707 0 0 1 .588-.081c.612.146 1.254.221 1.897.221 3.857 0 7-2.467 7-5.507s-3.143-5.507-7-5.507zm-3.25 3.461c.394 0 .714.32.714.714 0 .394-.32.714-.714.714a.712.712 0 0 1-.714-.714c0-.394.32-.714.714-.714zm4.5 0c.394 0 .714.32.714.714 0 .394-.32.714-.714.714a.712.712 0 0 1-.714-.714c0-.394.32-.714.714-.714z"/>
+            </svg>
+          </button>
+          <div class="wechat-qr-popup">
+            <img src="images/wechat.png" alt="WeChat QR Code" class="qr-code-popup">
+            <p class="qr-popup-text">扫码添加微信</p>
+          </div>
+        </div>
+        <button id="theme-toggle" class="action-btn theme-toggle" aria-label="Toggle theme">
+          <svg class="sun-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="moon-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <section class="blog-section" style="min-height: 70vh;">
+      <div class="container">
+        <h2 class="section-title"><i class="fas fa-blog"></i> 全部文章</h2>
+        <p style="color: var(--text-muted); font-size: 0.85rem; margin: 0.5rem 0 1.25rem;">共 6 篇</p>
+        <ol class="blog-list">
+          <li class="blog-list-item">
+            <a href="blog/我的足球理念：以 4-2-3-1 为基础的动态攻防哲学.html" class="blog-link">
+              <time class="blog-list-date" datetime="2026-12-26">Dec 26, 2026</time>
+              <span class="blog-list-title">我的足球理念：以 4-2-3-1 为基础的动态攻防哲学</span>
+            </a>
+          </li>
+          <li class="blog-list-item">
+            <a href="blog/命运：一个关于人生的非平稳动态优化问题.html" class="blog-link">
+              <time class="blog-list-date" datetime="2026-11-24">Nov 24, 2026</time>
+              <span class="blog-list-title">命运：一个关于人生的非平稳动态优化问题</span>
+            </a>
+          </li>
+          <li class="blog-list-item">
+            <a href="blog/从工程师思维到总监思维.html" class="blog-link">
+              <time class="blog-list-date" datetime="2026-11-19">Nov 19, 2026</time>
+              <span class="blog-list-title">从工程师思维到总监思维：AI 时代，你必须学会放手</span>
+            </a>
+          </li>
+          <li class="blog-list-item">
+            <a href="blog/向前还是向后.html" class="blog-link">
+              <time class="blog-list-date" datetime="2026-11-02">Nov 02, 2026</time>
+              <span class="blog-list-title">向前，还是向后：AI 时代的人类分野，以及文明的终极方向</span>
+            </a>
+          </li>
+          <li class="blog-list-item">
+            <a href="blog/AI让我们思考更多还是更少.html" class="blog-link">
+              <time class="blog-list-date" datetime="2026-07-19">Jul 19, 2026</time>
+              <span class="blog-list-title">AI 让我们思考得更多了，还是更少了？</span>
+            </a>
+          </li>
+          <li class="blog-list-item">
+            <a href="blog/hello-world.html" class="blog-link">
+              <time class="blog-list-date" datetime="2026-04-10">Apr 10, 2026</time>
+              <span class="blog-list-title">Hello, World!</span>
+            </a>
+          </li>
+        </ol>
+        <p style="margin-top: 1.5rem;">
+          <a href="index.html" style="color: var(--accent-color); font-size: 0.85rem; text-decoration: none;">← 返回首页</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="academic-footer">
+    <div class="container">
+      <p>&copy; 2025 Fengze Han. All rights reserved.</p>
+      <p><em>Last updated: December 2026</em></p>
+    </div>
+  </footer>
+
+  <!-- Theme Toggle Script -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const themeToggle = document.getElementById('theme-toggle');
+      const html = document.documentElement;
+
+      if (!themeToggle) {
+        console.error('Theme toggle button not found');
+        return;
+      }
+
+      themeToggle.addEventListener('click', function() {
+        const currentTheme = html.getAttribute('data-theme');
+        const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+
+        html.setAttribute('data-theme', newTheme);
+        localStorage.setItem('theme', newTheme);
+      });
+    });
+  </script>
+</body>
+
+</html>

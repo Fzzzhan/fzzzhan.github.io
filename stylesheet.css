@@ -1123,6 +1123,30 @@ h1, h2, h3, h4, h5, h6 {
   outline-offset: 3px;
 }
 
+.blog-view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+  color: var(--accent-color);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.blog-view-all:hover {
+  color: var(--primary-color);
+}
+
+.blog-view-all span {
+  transition: transform 0.2s ease;
+}
+
+.blog-view-all:hover span {
+  transform: translateX(2px);
+}
+
 /* Blog Article Pages */
 .blog-article {
   background: var(--background-color);
