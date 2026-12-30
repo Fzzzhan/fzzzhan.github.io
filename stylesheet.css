@@ -6,9 +6,6 @@
  */
 /* Academic Website Styling - Enhanced Professional Design */
 
-/* Import Google Fonts for Academic Look - Premium Academic Typography */
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap');
-
 /* Reset and Base Styles */
 * {
   margin: 0;
@@ -17,6 +14,7 @@
 }
 
 :root {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   --primary-color: #1a365d;
   --secondary-color: #2d3748;
   --accent-color: #3182ce;
@@ -41,7 +39,7 @@
 }
 
 body {
-  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font-sans);
   line-height: 1.7;
   color: var(--text-primary);
   background-color: var(--background-light);
@@ -50,7 +48,7 @@ body {
 
 /* Typography Hierarchy */
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'EB Garamond', 'Crimson Text', Georgia, serif;
+  font-family: var(--font-sans);
   font-weight: 600;
   line-height: 1.3;
   margin-bottom: 1rem;
@@ -90,7 +88,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .chinese-name {
-  font-family: 'STFangsong', 'SimSun', serif;
+  font-family: var(--font-sans);
   font-size: 2.2rem;
   color: var(--primary-color);
   font-weight: 600;
@@ -1021,7 +1019,7 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   gap: 0.5rem;
   color: var(--primary-color);
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: var(--font-sans);
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -1032,7 +1030,7 @@ h1, h2, h3, h4, h5, h6 {
   content: '+';
   width: 0.75rem;
   color: var(--accent-color);
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: var(--font-sans);
   font-size: 0.95rem;
   font-weight: 500;
 }
@@ -1084,7 +1082,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .blog-list-title {
-  font-family: 'EB Garamond', 'Crimson Text', Georgia, serif;
+  font-family: var(--font-sans);
   font-size: 1.08rem;
   font-weight: 500;
   line-height: 1.4;
@@ -1093,7 +1091,7 @@ h1, h2, h3, h4, h5, h6 {
 .blog-link::after {
   content: '\2192';
   color: var(--text-muted);
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: var(--font-sans);
   font-size: 0.9rem;
   font-weight: 400;
   transition: color 0.2s ease, transform 0.2s ease;
@@ -1336,7 +1334,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600;
   color: var(--primary-color);
   margin-bottom: 1rem;
-  font-family: 'EB Garamond', 'Crimson Text', Georgia, serif;
+  font-family: var(--font-sans);
 }
 
 .abstract-text {
@@ -2398,7 +2396,7 @@ html {
 }
 
 .interest-section-title {
-  font-family: 'EB Garamond', serif;
+  font-family: var(--font-sans);
   font-size: 1.1rem;
   font-weight: 600;
   color: var(--primary-color);
