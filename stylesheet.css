@@ -1090,11 +1090,6 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.4;
 }
 
-.blog-list-item:first-child .blog-list-title {
-  color: inherit;
-  font-size: inherit;
-}
-
 .blog-link::after {
   content: '\2192';
   color: var(--text-muted);
@@ -2228,8 +2223,7 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 0.7rem;
   }
 
-  .blog-list-title,
-  .blog-list-item:first-child .blog-list-title {
+  .blog-list-title {
     font-size: 1rem;
     line-height: 1.4;
   }
